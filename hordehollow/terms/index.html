@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Terms of service for Horde Hollow, a zombie base-building game by Printed Theories: rules, purchases and refunds.">
+<title>Horde Hollow Terms of Service</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+img { max-width: 100%; }
+
+/* Layout: one readable column, a camp-sign header band, numbered-free sections with a quick-jump bar */
+:root {
+  --bg: #F3F5F1;
+  --paper: #FFFFFF;
+  --fg: #1C2420;
+  --muted: #56625B;
+  --line: #D9E0DA;
+  --glow: #2E8B47;
+  --glow-soft: #E3F2E6;
+  --band: #1E2A23;
+  --band-fg: #E9F3EC;
+  --display: "Barlow Condensed", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --body: "Source Sans 3", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111613; --paper: #18201B; --fg: #E4ECE6; --muted: #9AAAA0; --line: #2A352E;
+    --glow: #6FE38A; --glow-soft: #1D2E22; --band: #0B0F0C; --band-fg: #E4ECE6; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111613; --paper: #18201B; --fg: #E4ECE6; --muted: #9AAAA0; --line: #2A352E;
+  --glow: #6FE38A; --glow-soft: #1D2E22; --band: #0B0F0C; --band-fg: #E4ECE6; color-scheme: dark;
+}
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 17px; line-height: 1.6; }
+.band { background: var(--band); color: var(--band-fg); }
+.wrap { max-width: 760px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header .wrap { padding-block: 40px 28px; }
+.eyebrow { font-family: var(--display); letter-spacing: 0.14em; text-transform: uppercase; font-size: 15px; color: var(--glow); }
+.band .eyebrow { color: #7CFF8A; }
+h1 { font-family: var(--display); font-weight: 700; font-size: clamp(38px, 7vw, 56px); line-height: 1.02; margin: 6px 0 10px; text-wrap: balance; }
+.lede { color: color-mix(in srgb, var(--band-fg) 80%, transparent); margin: 0; max-width: 60ch; }
+.meta { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 14px; color: color-mix(in srgb, var(--band-fg) 70%, transparent); }
+nav.jump { border-bottom: 1px solid var(--line); background: var(--paper); }
+nav.jump .wrap { display: flex; flex-wrap: wrap; gap: 6px 18px; padding-block: 12px; font-size: 15px; }
+nav.jump a { color: var(--fg); text-decoration: none; border-bottom: 2px solid transparent; }
+nav.jump a:hover, nav.jump a:focus-visible { border-color: var(--glow); outline: none; }
+main .wrap { padding-block: 12px 56px; }
+section { padding-top: 28px; }
+h2 { font-family: var(--display); font-weight: 700; font-size: 28px; letter-spacing: 0.01em; margin: 0 0 8px; text-wrap: balance; }
+p, li { max-width: 66ch; }
+ul { padding-left: 20px; }
+li { margin: 4px 0; }
+.table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); }
+table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 15px; }
+th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-family: var(--display); font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+tr:last-child td { border-bottom: none; }
+.delete { margin-top: 12px; background: var(--glow-soft); border: 1px solid color-mix(in srgb, var(--glow) 40%, transparent); border-radius: 10px; padding: 18px 20px; }
+.delete h2 { color: var(--fg); }
+.steps { counter-reset: s; list-style: none; padding: 0; margin: 10px 0; display: grid; gap: 8px; }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: baseline; }
+.steps li::before { content: counter(s); font-family: var(--display); font-weight: 700; font-size: 18px; color: var(--glow); }
+.ui { font-family: var(--display); font-weight: 700; letter-spacing: 0.04em; }
+.email { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.email code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 15px; background: var(--paper); border: 1px solid var(--line); padding: 3px 8px; border-radius: 6px; user-select: all; word-break: break-all; }
+button.copy { font: 600 14px var(--body); color: var(--fg); background: var(--paper); border: 1px solid var(--line); border-radius: 6px; padding: 3px 10px; cursor: pointer; }
+button.copy:focus-visible { outline: 2px solid var(--glow); outline-offset: 2px; }
+footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+footer .wrap { padding-block: 20px 32px; }
+a { color: var(--glow); }
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <div class="eyebrow">Horde Hollow · Terms of Service</div>
+    <h1>The rules for playing Horde Hollow</h1>
+    <p class="lede">These terms are the agreement between you and Printed Theories, who make Horde Hollow. They cover your account, how to behave, what you're buying when you spend real money, and what happens if a purchase is refunded. They're short on purpose.</p>
+    <div class="meta"><span>Effective December 2, 2026</span><span>Developer: Printed Theories</span></div>
+  </div>
+</header>
+
+<nav class="jump" aria-label="On this page">
+  <div class="wrap">
+    <a href="#agree">Agreeing</a>
+    <a href="#age">Age</a>
+    <a href="#account">Your account</a>
+    <a href="#conduct">Playing fair</a>
+    <a href="#items">Virtual items</a>
+    <a href="#refunds">Purchases and refunds</a>
+    <a href="#game">The game</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main>
+  <div class="wrap">
+    <section id="agree">
+      <h2>Agreeing to these terms</h2>
+      <p>By installing or playing Horde Hollow you agree to these terms and to the <a href="../privacy/">privacy policy</a>. If you don't agree, please don't play.</p>
+    </section>
+
+    <section id="age">
+      <h2>Age</h2>
+      <p>Horde Hollow is for players 13 and older. If you're under 18 (or under the age of majority where you live), a parent or guardian must read and agree to these terms for you, and should be the one who approves any purchase.</p>
+    </section>
+
+    <section id="account">
+      <h2>Your account</h2>
+      <ul>
+        <li>The game makes an account for you the first time you play. Your progress is saved to it online.</li>
+        <li>Your account is for you. Don't sell, share, trade or buy accounts.</li>
+        <li>You're responsible for what happens on your account.</li>
+        <li>You can delete your account at any time from <span class="ui">SETTINGS</span> &gt; <span class="ui">DELETE ACCOUNT</span>. See the <a href="../privacy/#delete-account">privacy policy</a> for what that removes.</li>
+      </ul>
+    </section>
+
+    <section id="conduct">
+      <h2>Playing fair</h2>
+      <p>To keep the game fun for everyone, don't:</p>
+      <ul>
+        <li>cheat: modified versions of the game, hacks, bots, or tools that change how the game works;</li>
+        <li>exploit bugs on purpose (please tell us about them instead);</li>
+        <li>harass, threaten or bully other players, or use hateful, sexual or violent language in names or clan chat;</li>
+        <li>pretend to be someone else, including us;</li>
+        <li>share personal information (yours or anyone else's) in chat;</li>
+        <li>sell, trade or advertise anything in the game.</li>
+      </ul>
+      <p>Clan chat is filtered, and you can report or block any player. If you break these rules we may warn you, mute you, reset what you gained unfairly, or suspend or close your account, depending on how serious it is.</p>
+    </section>
+
+    <section id="items">
+      <h2>Virtual items</h2>
+      <ul>
+        <li>Gold Teeth, resources, skins, the Survivor Pass and everything else in the game are virtual items. Buying or earning one gives you a personal right to use it in Horde Hollow; you don't own it.</li>
+        <li>Virtual items have no cash value. They can't be exchanged for real money, sold, or moved to another player or game.</li>
+        <li>Bought Gold Teeth don't expire.</li>
+        <li>Nothing random is sold for real money. Money buys time and looks, not power.</li>
+        <li>If your account is deleted or closed, its virtual items go with it.</li>
+      </ul>
+    </section>
+
+    <section id="refunds">
+      <h2>Purchases and refunds</h2>
+      <ul>
+        <li>Purchases are made through Google Play or the App Store, and their terms for payments also apply. We never see your card or account details.</li>
+        <li>Items you buy are delivered right away, so <strong>purchases are final and non-refundable, except where the law where you live requires a refund</strong>.</li>
+        <li>If something you paid for doesn't arrive, email us with your receipt and we'll deliver it or help you get your money back.</li>
+        <li>Refunds are handled by Google or Apple. If a purchase is refunded, we take back what it gave you. For Gold Teeth, that amount is taken from your balance, even if it goes below zero. You can keep playing, but you can't spend Gold Teeth until your balance is above zero again.</li>
+        <li>A Survivor Pass can be refunded once per account. After that, pass purchases are final.</li>
+        <li>Please contact us before asking your bank to reverse a payment, so we can try to fix the problem first.</li>
+      </ul>
+    </section>
+
+    <section id="game">
+      <h2>The game</h2>
+      <ul>
+        <li>Horde Hollow is updated often. We may add, change, rebalance or remove features, items and events.</li>
+        <li>Some camps you meet are rival crews: bot camps run by the game. They're always labelled and never appear on leaderboards.</li>
+        <li>The game is provided as it is. We work to keep it running, but it may sometimes be unavailable or have bugs, and online features need an internet connection.</li>
+        <li>As far as the law allows, we aren't responsible for indirect losses from using the game, and our total responsibility to you is limited to what you paid us in the last six months.</li>
+        <li>Horde Hollow, its art, music and characters belong to Printed Theories.</li>
+        <li>These terms are governed by the laws of the State of Texas, USA, without taking away any rights the law where you live gives you.</li>
+      </ul>
+    </section>
+
+    <section id="changes">
+      <h2>Changes to these terms</h2>
+      <p>If we change these terms, we'll update this page and the effective date above. If a change is important, we'll tell you in the game first.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Questions, purchase problems or reports: <span class="email"><code id="addr">printedtheories.official@gmail.com</code><button class="copy" type="button" id="copyBtn">Copy</button></span></p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">Horde Hollow is made by Printed Theories. <a href="../privacy/">Privacy policy</a> · <a href="../credits/">Credits and licences</a></div>
+</footer>
+<script>
+document.getElementById("copyBtn").addEventListener("click", function () {
+  var btn = this, text = document.getElementById("addr").textContent;
+  function selectIt() {
+    var r = document.createRange(); r.selectNodeContents(document.getElementById("addr"));
+    var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+    btn.textContent = "Selected";
+  }
+  try {
+    navigator.clipboard.writeText(text).then(function () { btn.textContent = "Copied"; }, selectIt);
+  } catch (e) { selectIt(); }
+});
+</script>
+</body>
+</html>
